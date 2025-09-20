@@ -1,0 +1,102 @@
+/* Reset some default spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background: #0f0f0f;
+  color: #f1f1f1;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(90deg, #ff4b2b, #ff416c);
+  color: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  text-shadow: 0 2px 5px rgba(0,0,0,0.6);
+}
+
+/* Layout */
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Card styling */
+section {
+  background: #1e1e1e;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0px 0px 20px rgba(255, 65, 108, 0.35);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 0px 30px rgba(255, 65, 108, 0.6);
+}
+
+section img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.content {
+  padding: 15px;
+}
+
+.content h2 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  color: #ff416c;
+}
+
+.content p {
+  font-size: 0.95rem;
+  margin: 6px 0;
+  color: #ddd;
+}
+
+.content h3 {
+  margin-top: 10px;
+  font-size: 1.1rem;
+  color: #ff4b2b;
+}
+
+ul {
+  margin-top: 8px;
+  padding-left: 18px;
+}
+
+ul li {
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+  color: #bbb;
+}
+
+/* Search bar */
+#searchBar {
+  margin-top: 15px;
+  padding: 10px 15px;
+  width: 70%;
+  border: none;
+  border-radius: 25px;
+  outline: none;
+  font-size: 1rem;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.4);
+}
